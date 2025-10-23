@@ -1,0 +1,1 @@
+cl -nologo -O2 win_app.cpp -Fesynthposer -link user32.lib dsound.lib d2d1.lib dwrite.lib ole32.lib
